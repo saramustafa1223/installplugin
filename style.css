@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#change{
+    padding: 10px;
+    background-color: lightblue;
+    border: 1px solid blue;
+    border-radius: 10px;
+    transition: .5s;
+    margin-top: 10px;
+}
+
+#change:hover{
+    cursor: pointer;
+    transform: scale(1.05);
+}
